@@ -1,0 +1,1 @@
+print(max(open(__file__).read().split(),key=open(__file__).read().split().count))
